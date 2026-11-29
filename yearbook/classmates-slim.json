@@ -3036,7 +3036,8 @@
       "activities": "Student Council 4; Social Committee 2, 3, 4; Italian Club 2; Ways and Means Committee 4; Hockey Club 4.",
       "has_photo": true,
       "file": "crops/25_02_fusco_diane_marie.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/fusco_diane.html"
     },
     {
       "last": "Fusco",
