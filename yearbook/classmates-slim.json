@@ -3776,7 +3776,8 @@
       "activities": "National Honor Society 3, 4; Band 2, 3, 4, Squad Leader 4; German Club 3, 4; Science Club 2, 3, Program Chairman 3; Library Aid 4; Photography Club 4; Math Team 3, 4.",
       "has_photo": true,
       "file": "crops/30_12_hanoian_martin_sahag.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/hanoian_martin.html"
     },
     {
       "last": "Hargraves",
