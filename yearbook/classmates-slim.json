@@ -1422,7 +1422,8 @@
       "activities": "",
       "has_photo": true,
       "file": "crops/12_02_cavanaugh_stephen_alan.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/stephen_cavanaugh.html"
     },
     {
       "last": "Cedar",
