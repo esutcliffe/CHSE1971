@@ -7808,7 +7808,8 @@
       "activities": "Tutoring 4; Thunderbolt 3.",
       "has_photo": true,
       "file": "crops/62_05_sullivan_susanne_marie.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/sullivan_susanne.html"
     },
     {
       "last": "Sullivan",
