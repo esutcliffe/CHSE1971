@@ -638,7 +638,8 @@
       "activities": "Future Farmers 3, 4.",
       "has_photo": true,
       "file": "crops/06_05_blinkhorn_richard.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/blinkhorn_richard.html"
     },
     {
       "last": "Blinkhorn",
