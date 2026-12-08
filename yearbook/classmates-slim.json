@@ -3106,7 +3106,8 @@
       "activities": "Cheerleading 2; Majorettes 4; Mixed Chorus 2; A Cappella Choir 3, 4; Class Council 2; Hockey Club 3, 4; Modern Dance 3; Football Follies 3, 4; Leader Corps 4; Social Committee 3, 4; Wrestling Club 4.",
       "has_photo": true,
       "file": "crops/25_07_garland_jane_elizabeth.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/garland_jane.html"
     },
     {
       "last": "Garnett",
