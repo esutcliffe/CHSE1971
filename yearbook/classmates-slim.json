@@ -5124,7 +5124,8 @@
       "activities": "National Honor Society 3, 4; Cervantes Club 3, 4; Spanish Club 4; Italian Club 2; Tutoring 2.",
       "has_photo": true,
       "file": "crops/41_03_marandola_marilyn.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/marandola_marilyn.html"
     },
     {
       "last": "March",
