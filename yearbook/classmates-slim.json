@@ -5229,7 +5229,8 @@
       "activities": "Thunderbolt 3, 4, Editor-in-Chief 3, 4; Debating Team 2, 3; Indoor Track 2, 3, 4; Outdoor Track 2, 3, 4; Cross Country 3, 4.",
       "has_photo": true,
       "file": "crops/42_04_martin_paul_kenneth.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/martin_paul.html"
     },
     {
       "last": "Martini",
