@@ -7714,7 +7714,8 @@
       "activities": "Thunderbolt Staff 3, 4, Junior Editor 3, Senior Editor 4; Orchestra 2, 3; Chess Club 2; National Honor Society 3, 4.",
       "has_photo": true,
       "file": "crops/61_04_stevens_robert_g.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/stevens_robert.html"
     },
     {
       "last": "Stewart",
