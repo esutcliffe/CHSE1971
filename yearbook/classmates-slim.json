@@ -58,7 +58,8 @@
       "activities": "Cross Country 2, 3, 4; Indoor Track 2, 3, 4; Outdoor Track 2, 3, 4; Thunderbolt 3, 4, News Editor 4; National Honor Society 3, 4; Debating Team 3; Chess Club 2.",
       "has_photo": true,
       "file": "crops/01_05_adelsberger_peter_francis.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/adelsberger_peter.html"
     },
     {
       "last": "Adler",
