@@ -3715,7 +3715,8 @@
       "activities": "National Honor Society 3, 4; Tutoring 3; Future Teachers 2; Future Nurses 2, 3, Program Chairman 3; Ski Club 2, 3, 4; Modern Dance 3, 4; Leader Corps 4; Red Cross Council 3, 4; Spanish Club 2; R.I.C. History Colloquia 3; Thyrsus Club 2, 3.",
       "has_photo": true,
       "file": "crops/30_07_haggstrom_mary_lee.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/haggstrom_marylee.html"
     },
     {
       "last": "Hall",
