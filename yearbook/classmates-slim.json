@@ -3988,7 +3988,8 @@
       "activities": "Charisma 2, 3, 4, Secretary 3, 4; Dean's Council 3, 4, Secretary 4; Civic Leadership 3, 4, Acting Secretary 4; Junior Alliance Francais 3, 4; French Club 3, 4, Acting President 4; A Cappella Choir 3, 4; Leader Corps 3, 4; National Honor Society 3, 4.",
       "has_photo": true,
       "file": "crops/32_04_houston_hope_jane.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/houston_hope.html"
     },
     {
       "last": "Hoyle",
