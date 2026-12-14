@@ -2414,7 +2414,8 @@
       "activities": "Band 3, 4; Stage Band 3, 4.",
       "has_photo": true,
       "file": "crops/19_10_diprete_joseph_anthony.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/diprete_joseph.html"
     },
     {
       "last": "Dittelman",
