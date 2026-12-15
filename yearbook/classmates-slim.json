@@ -7084,7 +7084,8 @@
       "activities": "Retailing 4; Data Processing 4; DECA 4; Intramurals 2, 3.",
       "has_photo": true,
       "file": "crops/56_04_saccoccia_trudy_ann.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/saccoccia_trudy.html"
     },
     {
       "last": "Safford",
