@@ -1,8 +1,8 @@
 {
   "title": "CHSE Class of 1971",
-  "count": 757,
+  "count": 756,
   "photos": 686,
-  "no_photo": 71,
+  "no_photo": 70,
   "classmates": [
     {
       "last": "Abbenante",
@@ -5617,18 +5617,6 @@
       "status_source": "in_memoriam_editor_2026_09_19"
     },
     {
-      "last": "McSparren",
-      "first": "John",
-      "caption": "McSparren, John",
-      "address": "",
-      "activities": "John does not appear in the 1971 senior class yearbook.",
-      "has_photo": false,
-      "file": "blanks/blank-male-sm.jpg",
-      "status": "deceased",
-      "status_href": "../deceased/",
-      "status_source": "non_yearbook_xlsx_2026"
-    },
-    {
       "last": "Mechnig",
       "first": "Robert James",
       "caption": "Mechnig, Robert James",
@@ -8739,7 +8727,7 @@
   "status_counts": {
     "in_touch": 284,
     "missing": 351,
-    "deceased": 122,
+    "deceased": 121,
     "none": 0
   }
 }
