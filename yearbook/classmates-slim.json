@@ -4394,9 +4394,9 @@
       "activities": "Football 2, 3, 4; Football Club 2, 3, 4; Hockey 2, 3, 4; National Honor Society 3, 4; Baseball 2, 3, 4; Hockey Club 4.",
       "has_photo": true,
       "file": "crops/35_08_kenney_edward_paul.jpg",
-      "status": "missing",
+      "status": "deceased",
       "status_href": "../Obituaries/EdwardKenney.htm",
-      "status_source": "missing_classmates_xlsx_2026"
+      "status_source": "obituary_brust_2026"
     },
     {
       "last": "Kezirian",
@@ -8727,8 +8727,8 @@
   ],
   "status_counts": {
     "in_touch": 284,
-    "missing": 351,
-    "deceased": 121,
+    "missing": 350,
+    "deceased": 122,
     "none": 0
   }
 }
