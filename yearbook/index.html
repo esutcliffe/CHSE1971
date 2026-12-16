@@ -48,6 +48,9 @@
   }
   .search:focus { outline: 2px solid var(--navy); outline-offset: 1px; }
   .meta { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+  .meta a.count-link { color: inherit; text-decoration: none; }
+  .meta a.count-link:hover,
+  .meta a.count-link:focus { text-decoration: underline; }
   .legend {
     display: flex;
     flex-wrap: wrap;
@@ -339,9 +342,15 @@
         }
       });
     });
-    meta.textContent = query
+    const metaText = query
       ? `${shown} match${shown === 1 ? "" : "es"} of ${classmates.length}`
       : `${classmates.length} classmates`;
+    meta.innerHTML = "";
+    const metaLink = document.createElement("a");
+    metaLink.className = "count-link";
+    metaLink.href = "../counting-the-class.html";
+    metaLink.textContent = metaText;
+    meta.appendChild(metaLink);
     noresults.style.display = shown ? "none" : "block";
     renderAz(null);
   }
