@@ -3543,7 +3543,8 @@
       "activities": "German Club 4, Vice-President 4; Civic Leadership 4; Science Club 3, Vice-President 3; Band 2; Chess Club 2.",
       "has_photo": true,
       "file": "crops/29_01_greenfield_marc_alan.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/greenfield_marc.html"
     },
     {
       "last": "Greenhalgh",
