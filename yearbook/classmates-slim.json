@@ -6416,7 +6416,8 @@
       "activities": "Charisma 4, Business Manager 4; Office Practice 4; Thunderbolt Staff 3; Poetry Seminars 2, 3; Football Follies 4; G.A.A. 2, 3, 4; Future Teachers Club 2.",
       "has_photo": true,
       "file": "crops/51_05_petracca_gail_marie.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/petracca_gail.html"
     },
     {
       "last": "Pezza",
