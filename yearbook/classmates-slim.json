@@ -7126,7 +7126,8 @@
       "activities": "Wrestling 2, 3, 4; Baseball 2, 3, 4; Soccer 4; A Cappella Choir 2, 3, 4; Chess Club 2; Wrestling Club 2, 3, 4; Soccer Club 4.",
       "has_photo": true,
       "file": "crops/57_03_santoro_sebastian_s.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/santoro_sebastian.html"
     },
     {
       "last": "Santurri",
