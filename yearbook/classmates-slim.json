@@ -436,7 +436,8 @@
       "activities": "Talent Show 3, 4; Italian Club 4.",
       "has_photo": true,
       "file": "crops/04_04_barrie_alison.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/barrie_alison.html"
     },
     {
       "last": "Barry",
