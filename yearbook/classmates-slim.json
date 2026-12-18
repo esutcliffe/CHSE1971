@@ -2725,7 +2725,8 @@
       "activities": "Debating Team 2, 3, Secretary 2; National Honor Society 3, 4; Junior Alliance Fran\u00e7aise 2, 3, 4; R.I.C. History Colloquium 3; Thunderbolt 2, 3, 4; Cranstonian Advertising Staff 3; Foster Parents Comm. 4; Thyrsus Club 2, 3; French Club 2, 3.",
       "has_photo": true,
       "file": "crops/22_07_fain_cheryl_ann.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/fain_cheryl.html"
     },
     {
       "last": "Faiola",
