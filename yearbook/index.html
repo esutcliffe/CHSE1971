@@ -223,7 +223,7 @@
   <div id="status" class="status">Loading classmates…</div>
   <div id="noresults" class="no-results">No classmates match that search.</div>
   <div id="app"></div>
-  <footer>Senior portraits from the 1971 yearbook · colored names show status; links go to bio, missing list, obituary, or in memoriam</footer>
+  <footer>Senior portraits from the 1971 yearbook · colored names show status; links go to bio, out of touch list, obituary, or in memoriam</footer>
 </div>
 <script>
 (async function () {
@@ -236,12 +236,12 @@
   const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
   const STATUS_LABEL = {
     in_touch: "In touch — open bio",
-    missing: "Missing — open list",
+    missing: "Out of touch — open list",
     deceased: "Deceased — in memoriam"
   };
   const LEGEND_COMPACT = `<div class="legend legend-compact" aria-hidden="true">
       <span class="legend-item"><span class="ex in_touch">Name</span><span class="legend-label">In touch</span></span>
-      <span class="legend-item"><span class="ex missing">Name</span><span class="legend-label">Missing</span></span>
+      <span class="legend-item"><span class="ex missing">Name</span><span class="legend-label">Out of touch</span></span>
       <span class="legend-item"><span class="ex deceased">Name</span><span class="legend-label">Deceased</span></span>
     </div>`;
 
@@ -282,7 +282,7 @@
     const label = (st === "deceased" && href && /Obituaries/i.test(href))
       ? "Deceased — open obituary"
       : (st === "missing" && href && /bios\//i.test(href))
-        ? "Missing — open bio"
+        ? "Out of touch — open bio"
         : STATUS_LABEL[st];
     if (st && href && label) {
       return `<a class="name-link ${st}" href="${escapeAttr(href)}" title="${escapeAttr(label)}">${escapeHtml(c.caption)}</a>`;
