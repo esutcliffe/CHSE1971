@@ -4268,7 +4268,8 @@
       "activities": "Modern Dance Club 4; Leader Corps 4; Ecology Action 3; Intramurals 3; Cranston Follies 4.",
       "has_photo": true,
       "file": "crops/34_11_jutras_jennifer_jean.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/jutras_jennifer.html"
     },
     {
       "last": "Kahn",
