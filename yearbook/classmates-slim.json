@@ -7608,7 +7608,8 @@
       "activities": "Class Council 4; Italian Club 2, 3; National Honor Society 3, 4; Ways and Means Committee 3, 4; Future Teachers 4; Tutoring 4; Football Follies 3.",
       "has_photo": true,
       "file": "crops/60_12_spremulli_paula_ann.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/spremulli_paula.html"
     },
     {
       "last": "Squillante",
