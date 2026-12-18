@@ -3637,8 +3637,8 @@
       "activities": "Russian Club 2; Ecology Action Movement 3; Tutoring 4.",
       "has_photo": true,
       "file": "crops/30_01_grossi_sandra_gloria.jpg",
-      "status": "missing",
-      "status_href": "../missing/",
+      "status": "deceased",
+      "status_href": "../Obituaries/SandraGrossi.htm",
       "status_source": "missing_classmates_xlsx_2026"
     },
     {
@@ -4752,7 +4752,7 @@
       "has_photo": true,
       "file": "crops/38_07_levin_barry_joel.jpg",
       "status": "missing",
-      "status_href": "../missing/",
+      "status_href": "../bios/levin_barry.html",
       "status_source": "missing_classmates_xlsx_2026"
     },
     {
