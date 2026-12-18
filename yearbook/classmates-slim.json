@@ -7723,7 +7723,8 @@
       "activities": "Charisma 2; Class Council 2, 3, 4; Social Committee 3, 4, Secretary 3, Chairman 4; Student Council 4; Ways and Means Committee 3.",
       "has_photo": true,
       "file": "crops/62_01_stoskopf_catherine.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/stoskopf_catherine.html"
     },
     {
       "last": "Stravato",
