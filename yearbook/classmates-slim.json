@@ -459,7 +459,8 @@
       "activities": "A Cappella Choir 2, 3, 4; Hockey Club 3, 4; National Honor Society 4.",
       "has_photo": true,
       "file": "crops/04_06_beach_susan_elizabeth.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/beach_susan.html"
     },
     {
       "last": "Beauchemin",
