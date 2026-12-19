@@ -24,7 +24,8 @@
       "activities": "Red Cross Council 2, 3, 4, Co-Chairman 3, Chairman 4; Student Council 4; National Honor Society 3, 4; Pan American Club 2, 3, 4; Ski Club 3, 4; Hockey Club 3.",
       "has_photo": true,
       "file": "crops/01_02_abbott_barbara_carroll.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/abbott_barbara.html"
     },
     {
       "last": "Abram",
