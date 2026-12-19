@@ -2354,7 +2354,8 @@
       "activities": "Wrestling 2, 3, 4, Captain 4; Wrestling Club 2, 3, 4; Senior Class Treasurer 4; Football 2; Football Club 2; AFS Club 4.",
       "has_photo": true,
       "file": "crops/19_04_digennaro_richard_v.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/digennaro_richard.html"
     },
     {
       "last": "DiMartino",
