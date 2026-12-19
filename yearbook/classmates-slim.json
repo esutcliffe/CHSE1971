@@ -4820,7 +4820,8 @@
       "activities": "U.R.I. Seminar 2; National Honor Society 3, 4; Mixed Chorus 2; Future Teachers 4; French Club 2; Pan American Club 2; Junior Class Council 3; Senior Class Council, Alternate 4.",
       "has_photo": true,
       "file": "crops/39_01_lipson_susan_gail.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/lipson_susan.html"
     },
     {
       "last": "Litterio",
