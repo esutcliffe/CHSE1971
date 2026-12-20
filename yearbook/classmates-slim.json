@@ -7696,7 +7696,8 @@
       "activities": "Charisma 3, 4, Editor-in-chief 4; Student Council 3, 4; Ways and Means Committee 2, 3, 4, Chairman 3; Citizenship Committee 3; Social Committee 3, 4; Thyrsus Club 2, 3.",
       "has_photo": true,
       "file": "crops/61_06_stickney_margaret_ann.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/stickney_margaret.html"
     },
     {
       "last": "Stockley",
