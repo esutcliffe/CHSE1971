@@ -3091,7 +3091,8 @@
       "activities": "Thunderbolt Staff 2, 4, Assistant Advertising Manager 4; Civic Leadership 4; Ways and Means Committee 4; Cranstonian Advertising Staff 4; Junior Talent Show 3; Poetry Club 3.",
       "has_photo": true,
       "file": "crops/25_05_gallo_donna_lynn.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/gallo_donna.html"
     },
     {
       "last": "Galoski",
