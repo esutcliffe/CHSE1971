@@ -5110,7 +5110,8 @@
       "activities": "Football Club 2; Basketball Club 2, 3, 4, Treasurer 4; Football 2; Basketball 2, 3, 4.",
       "has_photo": true,
       "file": "crops/41_02_manzi_ralph.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/manzi_ralph.html"
     },
     {
       "last": "Marandola",
