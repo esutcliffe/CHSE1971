@@ -6276,7 +6276,8 @@
       "activities": "Cheerleading 3, 4; Hockey Club 3; Spanish Club 2; Football Follies 3; Girl's Wrestling Club 4.",
       "has_photo": true,
       "file": "crops/50_04_paskin_katherine_ann.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/paskin_katherine.html"
     },
     {
       "last": "Pasquale",
