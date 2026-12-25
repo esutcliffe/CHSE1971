@@ -3176,7 +3176,8 @@
       "activities": "Future Nurses 2, 3, 4; Social Committee 3, 4; Senior Class Council Alternate 4; Ways and Means Committee 4; Hockey Club 4.",
       "has_photo": true,
       "file": "crops/26_04_geary_gail_frances.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/geary_gail.html"
     },
     {
       "last": "Gelfuso",
