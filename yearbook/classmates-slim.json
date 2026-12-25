@@ -289,7 +289,8 @@
       "activities": "Charisma Prose Staff 4; National Honor Society 3, 4; Leader Corps 4; Italian Club 3; Hockey Club 4.",
       "has_photo": true,
       "file": "crops/03_03_archetto_linda_carol.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/archetto_linda.html"
     },
     {
       "last": "Ardillo",
