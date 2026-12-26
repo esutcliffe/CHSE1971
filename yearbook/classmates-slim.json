@@ -7264,7 +7264,8 @@
       "activities": "",
       "has_photo": true,
       "file": "crops/58_04_shaghalian_ernest_c.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/shaghalian_ernest.html"
     },
     {
       "last": "Shapiro",
