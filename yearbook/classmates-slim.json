@@ -5514,7 +5514,8 @@
       "activities": "Hockey 2, 3, 4; Hockey Club 2, 3, 4, Vice President 4; Golf Team 2, 3, 4, Captain 4.",
       "has_photo": true,
       "file": "crops/44_01_mcgarry_kevin_patrick.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/mcgarry_kevin.html"
     },
     {
       "last": "McGill",
