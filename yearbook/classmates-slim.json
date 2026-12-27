@@ -2970,7 +2970,8 @@
       "activities": "Thyrsus Club 2, 3, 4; Student Tutoring 2, 3; Cranstonian Editorial Staff 4; Leader Corps 3, 4; Ecology Action 3; Cranstonian Homeroom Representative 3, 4; Cranston Follies 4.",
       "has_photo": true,
       "file": "crops/24_03_fowler_gail_barbara.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/fowler_gail.html"
     },
     {
       "last": "Fox",
@@ -3027,7 +3028,7 @@
       "has_photo": true,
       "file": "crops/24_08_frio_susan_c.jpg",
       "status": "missing",
-      "status_href": "../missing/",
+      "status_href": "../bios/frio_susan.html",
       "status_source": "missing_classmates_xlsx_2026"
     },
     {
