@@ -2882,7 +2882,8 @@
       "activities": "Football 2, 3, 4; Hockey 2, 3, 4; Track 2; Student Council 3; Football Club 2, 3, 4; Hockey Club 2, 3, 4.",
       "has_photo": true,
       "file": "crops/23_07_filippo_william_a.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/filippo_william.html"
     },
     {
       "last": "Fineberg",
