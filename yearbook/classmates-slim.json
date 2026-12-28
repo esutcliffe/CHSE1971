@@ -1161,7 +1161,8 @@
       "activities": "Thunderbolt 3; Social Committee 3; Wrestling Club 4; Christmas Ball Committee 4.",
       "has_photo": true,
       "file": "crops/10_05_campanile_ann_marie.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/campanile_annmarie.html"
     },
     {
       "last": "Campbell",
@@ -4163,7 +4164,7 @@
       "has_photo": false,
       "file": "blanks/blank-female-sm.jpg",
       "status": "missing",
-      "status_href": "../missing/",
+      "status_href": "../bios/jacobs_susan.html",
       "status_source": "non_yearbook_xlsx_2026"
     },
     {
