@@ -2314,7 +2314,9 @@
       "activities": "National Honor Society 3, 4, Chairman 4; Civic Leadership 4, President 4; Cranstonian Homeroom Representative 4; Tutoring 4.",
       "has_photo": true,
       "file": "crops/18_12_dibiasio_william_a.jpg",
-      "status": "in_touch"
+      "status": "deceased",
+      "status_href": "../deceased/",
+      "status_source": "slate_2014_ernest_approved"
     },
     {
       "last": "DiChiara",
