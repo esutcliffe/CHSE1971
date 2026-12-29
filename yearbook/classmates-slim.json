@@ -6314,7 +6314,8 @@
       "activities": "A Cappella Choir 2, 3, 4; National Honor Society 3, 4; Ways and Means Committee 4; U.R.I. Seminars in Oceanography 4.",
       "has_photo": true,
       "file": "crops/50_07_paster_bruce_jay.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/paster_bruce.html"
     },
     {
       "last": "Pastine",
