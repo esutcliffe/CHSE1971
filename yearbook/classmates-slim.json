@@ -6801,7 +6801,8 @@
       "activities": "Cranston Ecology Movement 3, 4, Publicity Chairman 4; Modern Dance 3, 4; Folk Workshop 3; Poetry Seminar 3.",
       "has_photo": true,
       "file": "crops/54_06_riccio_sandra_marie.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/riccio_sandra.html"
     },
     {
       "last": "Richard",
