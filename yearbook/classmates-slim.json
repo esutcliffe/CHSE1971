@@ -4144,7 +4144,8 @@
       "activities": "Future Nurses 2; Tutoring 2; Hockey Club 3, 4; Hockey Statistician 3, 4; Calendar Committee 4; Thunderbolt Staff 4; Ecology Club 3, 4; Thyrsus Club 4.",
       "has_photo": true,
       "file": "crops/33_08_izzo_donna_marie.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/izzo_donna.html"
     },
     {
       "last": "Jackson",
