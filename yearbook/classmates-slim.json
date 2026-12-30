@@ -8760,9 +8760,9 @@
     }
   ],
   "status_counts": {
-    "in_touch": 284,
-    "missing": 350,
-    "deceased": 122,
+    "in_touch": 282,
+    "missing": 348,
+    "deceased": 126,
     "none": 0
   }
 }
