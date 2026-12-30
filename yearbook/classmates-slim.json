@@ -7355,7 +7355,8 @@
       "activities": "French Club 2, 3; Junior Alliance Francais 3; Future Teachers Club 2, 3; Thunderbolt H.R. Representative 3.",
       "has_photo": true,
       "file": "crops/58_11_shocket_suanne.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/shocket_suanne.html"
     },
     {
       "last": "Sholes",
