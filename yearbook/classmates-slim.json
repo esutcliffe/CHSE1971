@@ -7193,7 +7193,8 @@
       "has_photo": true,
       "file": "crops/57_06_scherr_larry_keith.jpg",
       "status": "deceased",
-      "status_href": "../Obituaries/LarryScherr.htm"
+      "status_href": "../Obituaries/LarryScherr.htm",
+      "status_source": "obituary_eagletribune_2023"
     },
     {
       "last": "Schietromo",
