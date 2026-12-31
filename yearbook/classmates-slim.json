@@ -1229,7 +1229,8 @@
       "activities": "Senior Class Council Secretary 4; Hockey Club 2, 3, 4, Recording Secretary 3.",
       "has_photo": true,
       "file": "crops/10_11_cantone_dorothy_e.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/cantone_dorothy.html"
     },
     {
       "last": "Capuano",
