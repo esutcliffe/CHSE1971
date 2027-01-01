@@ -279,7 +279,8 @@
       "activities": "Dean's Council 2, 3, 4; National Honor Society 3, 4; Junior Alliance Fran\u00e7ais 4; Russian Club 2, 3; Thunderbolt 2.",
       "has_photo": true,
       "file": "crops/03_02_arbige_karen_l.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/arbige_karen.html"
     },
     {
       "last": "Archetto",
