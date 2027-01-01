@@ -2600,7 +2600,8 @@
       "activities": "Thunderbolt Staff 3, 4; Band 2, 3, 4; Orchestra 4; Baseball 2, 4; Ski Club 2, 4; Stage Band 3, 4.",
       "has_photo": true,
       "file": "crops/21_04_eckloff_dennis_richmond.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/eckloff_dennis.html"
     },
     {
       "last": "Eckloff",
