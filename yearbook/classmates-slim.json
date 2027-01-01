@@ -4936,7 +4936,8 @@
       "activities": "Band 2, 3, 4; Stage Band 3, 4.",
       "has_photo": true,
       "file": "crops/39_09_lucas_jeffrey_c.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/lucas_jeffrey.html"
     },
     {
       "last": "Lundy",
