@@ -6367,7 +6367,8 @@
       "activities": "Class Council 2, Alternate Delegate 2; Class Council 3, Delegate 3; Thunderbolt 3; Thyrsus Club 4; Italian Club 4.",
       "has_photo": true,
       "file": "crops/50_10_pennacchia_michael_joseph.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/pennacchia_michael.html"
     },
     {
       "last": "Perrino",
