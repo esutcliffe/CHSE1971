@@ -622,7 +622,8 @@
       "activities": "Band 2, 3, 4, Representative 4; Orchestra 3; Thunderbolt 4; National Honor Society 3, 4; Indoor Track 4.",
       "has_photo": true,
       "file": "crops/06_03_bickford_james_douglas.jpg",
-      "status": "in_touch"
+      "status": "in_touch",
+      "status_href": "../bios/bickford_james.html"
     },
     {
       "last": "Blair",
